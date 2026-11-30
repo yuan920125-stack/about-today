@@ -1,5 +1,18 @@
 // 每新增一篇日記，就在陣列最前面加入一個 {...}；首頁會自動按日期排序
 window.DIARIES = [
+   {
+    id: "2026-11-23",
+    date: "2026-11-23",
+    title: "minor snow",
+    image: "images/2026-11-23.png",
+    paragraphs: [
+      "No rain today, and it was 15°C (roughly 60°F, according to my mental math). I still haven't started wearing a thick coat. My forearms felt a little chilly while riding my bike, even though standing in the sunlight felt quite warm.",
+      "It dropped to 4°C in the early morning. I guess my landlord had the heater on…not sure what temperature it was set to, but otherwise, I probably would've woken up as a popsicle.",
+      "One of my roommates apparently went back to Taiwan last Wednesday, and the other didn't go to work today (same thing happened about a month ago). Looks like the Thanksgiving break has officially begun.",
+      "A friend from class said Thanksgiving here feels a lot like Lunar New Year. Come to think of it, minus the red envelopes, the store closures and everyone gathering around for a meal do feel pretty familiar. Speaking of Taiwan, I hope the election results show a wide enough margin to leave the other side with little room for argument.",
+      "A little after six this evening, I had a call with Lo's mom. Turns out they'd already found someone to spend time with the kids. I thought I was going to get to play with them. Other than my lease running through June, nothing around here seems eager to keep me around. Deep breath…as long as I can save up enough for a few things on my wishlist, that's good enough."
+    ]
+  },
   {
     id: "2026-11-9",
     date: "2026-11-09",
@@ -26,21 +39,21 @@ window.DIARIES = [
       "Still not sure whether to line up for some bookstore merch or go on a picnic this Saturday. I should also check out the flea market. Speaking of which, looks like @samlinmusic was playing pickleball at Memorial Park yesterday."
     ]
   },
-  {
-    id: "2026-10-26",
-    date: "2026-10-26",
-    title: "cold dew",
-    image: "images/2026-10-26.png",
-    // image: "",
-    imageAlt: "October 26 diary illustration",
-    paragraphs: [
-      "At noon, I grabbed some pull-apart bread with a layer of cheese sauce in the middle, paired it with BelGioioso Mascarpone, and ate the whole thing without considering fat content.",
-      "As I was tossing the packaging, I happened to glance at the dates…only to realize that both had expired on the exact same day: October 17. What a coincidence.",
-      "Later, I went to get some groceries. I hesitated between chocolate milk and a lactose-free option (was it Lactaid Calcium Enriched? I think so), but ended up choosing the chocolate milk. Nice choice, honestly.",
-      "When I headed out on my bike, I noticed that the right handlebar had gotten sticky and smelly from being out in the sun for so long. Someone also kindly pointed out that my rear tire needed some air.",
-      "That got me thinking about getting an electric scooter again…but I guess I'll just play it by ear for now."
-    ]
-  }
+  // {
+  //   id: "2026-10-26",
+  //   date: "2026-10-26",
+  //   title: "cold dew",
+  //   image: "images/2026-10-26.png",
+  //   // image: "",
+  //   imageAlt: "October 26 diary illustration",
+  //   paragraphs: [
+  //     "At noon, I grabbed some pull-apart bread with a layer of cheese sauce in the middle, paired it with BelGioioso Mascarpone, and ate the whole thing without considering fat content.",
+  //     "As I was tossing the packaging, I happened to glance at the dates…only to realize that both had expired on the exact same day: October 17. What a coincidence.",
+  //     "Later, I went to get some groceries. I hesitated between chocolate milk and a lactose-free option (was it Lactaid Calcium Enriched? I think so), but ended up choosing the chocolate milk. Nice choice, honestly.",
+  //     "When I headed out on my bike, I noticed that the right handlebar had gotten sticky and smelly from being out in the sun for so long. Someone also kindly pointed out that my rear tire needed some air.",
+  //     "That got me thinking about getting an electric scooter again…but I guess I'll just play it by ear for now."
+  //   ]
+  // }
 ];
 
 // 新日記範例：複製下方格式，貼到上方陣列第一篇前面（記得兩篇之間用逗號分隔）
