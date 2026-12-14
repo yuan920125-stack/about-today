@@ -1,6 +1,19 @@
 // 每新增一篇日記，就在陣列最前面加入一個 {...}；首頁會自動按日期排序
 window.DIARIES = [
-   {
+  {
+    id: "2026-12-07",
+    date: "2026-12-07",
+    title: "major snow",
+    image: "images/2026-12-07.png",
+    paragraphs: [
+      "My landlord seemed to be heading out around the same time. As I was approaching the intersection, I watched the 23 bus drive right past me. After waiting at the stop for a while, sure enough, my landlord showed up. Unfortunately, my puzzle-solving outing was no longer a secret.",
+      "Spotted a dog after getting off the bus, then noticed the uncle from church showing some people around campus. I ran into them again where they give away expired prepped meals, and finally said hello. I must've looked like a suspicious person loitering around. I'm grateful to the lady who prayed that I'd find a job that was right for me. I liked how she put it.",
+      "While I was seeing what was available, the girl I met over Thanksgiving showed up, too. Again, I didn't ask what her Chinese name was. It's finals week for them, and I forgot to share that little theory about eating before exams…something about blood going to the digestive system instead of the brain. I wonder how I felt back when I was a freshman, with winter break just around the corner.",
+      "An update on the baked goods I've tried from T&T lately: the ones with onion, fig, or custard fillings were pretty decent, as were some of the flaky pastries. Finding kataifi was a pleasant surprise, though most of the other breads and desserts were too sweet and heavy.",
+      "We're graduating tomorrow. Someone asked me last week if I liked living in California. The usual answer…the weather really is lovely. Winter temperatures hover around 5–15°C (I've finally switched to a thick jacket), and the neighborhood I live in feels quite safe. Can't quite tell whether I'm simply content with what I have or resilient enough to make the best of things. Either way, I hope I remain kind."
+    ]
+  },
+  {
     id: "2026-11-23",
     date: "2026-11-23",
     title: "minor snow",
