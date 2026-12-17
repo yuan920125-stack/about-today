@@ -480,12 +480,18 @@
         .join('');
 
       document.getElementById('article').innerHTML = `
-        <div class="entry-date">
+        <div class="entry-date" style="margin-bottom: 20px;">
           ${escapeHTML(formatDate(selected.date))}
         </div>
         
+        ${'' /* 
+          <div class="entry-date">
+            ${escapeHTML(formatDate(selected.date))}
+          </div>
+        */}
+        
         ${'' /* <h2>${escapeHTML(selected.title)}</h2> */}
-
+        
         ${
           selected.image
             ? `<img
@@ -495,14 +501,6 @@
                >`
             : ''
         }
-
-        <div class="prose">
-          ${paras}
-        </div>
-
-        <div class="endmark" aria-hidden="true">
-          ✧ ✧ ✧
-        </div>
       `;
 
     } else {
