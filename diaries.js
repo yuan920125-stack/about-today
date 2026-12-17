@@ -1,10 +1,10 @@
 // 每新增一篇日記，就在陣列最前面加入一個 {...}；首頁會自動按日期排序
 window.DIARIES = [
   {
-    id: "2026-12-07",
+    id: "2026-12-7",
     date: "2026-12-07",
     title: "major snow",
-    image: "images/2026-12-07.png",
+    image: "images/2026-12-7.png",
     paragraphs: [
       "My landlord seemed to be heading out around the same time. As I was approaching the intersection, I watched the 23 bus drive right past me. After waiting at the stop for a while, sure enough, my landlord showed up. Unfortunately, my puzzle-solving outing was no longer a secret.",
       "Spotted a dog after getting off the bus, then noticed the uncle from church showing some people around campus. I ran into them again where they give away expired prepped meals, and finally said hello. I must've looked like a suspicious person loitering around. I'm grateful to the lady who prayed that I'd find a job that was right for me. I liked how she put it.",
